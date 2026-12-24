@@ -11,6 +11,12 @@ November 2026
 
 ---
 
+## Can the model follow one voice?
+
+On 1,135 test clips with noise or competing speech, the model improved SI-SDR by **10.78 dB** on average. The main failure mode is choosing the wrong speaker. [See the test breakdown](#test-metrics).
+
+![Spectrograms from test example 49](report/figures/spec_ex049.png)
+
 ## Overview
 
 Target speaker extraction (TSE) keeps one enrolled voice while removing competing talkers and
@@ -116,8 +122,8 @@ latency. CPU speed has not been measured.
 ### 1. Clone the repository
 
 ```bash
-git clone git@github.com:frecklehead/SIC-AI-Project.git
-cd SIC-AI-Project
+git clone git@github.com:frecklehead/target-speech-enhancement.git
+cd target-speech-enhancement
 ```
 
 ### 2. Create a Python environment
@@ -202,7 +208,7 @@ as the main document.
   institution = {Tribhuvan University, Pulchowk Campus},
   year        = {2026},
   type        = {SIC-AI Capstone Mid-Term Report},
-  url         = {https://github.com/frecklehead/SIC-AI-Project}
+  url         = {https://github.com/frecklehead/target-speech-enhancement}
 }
 ```
 
@@ -210,3 +216,4 @@ as the main document.
 
 This work was carried out under the SIC-AI Capstone Project at Pulchowk Campus, Tribhuvan
 University. We thank our supervisors, Arun Timilsena and Suresh Pokharel, for their guidance.
+
