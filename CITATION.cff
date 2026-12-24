@@ -3,8 +3,8 @@ message: "If you use this repository or the report, please cite the mid-term rep
 title: "Speaker-Aware Noise Cancellation and Target Speech Enhancement"
 version: 0.1.0
 date-released: "2026-11-03"
-repository-code: "https://github.com/frecklehead/SIC-AI-Project"
-url: "https://github.com/frecklehead/SIC-AI-Project"
+repository-code: "https://github.com/frecklehead/target-speech-enhancement"
+url: "https://github.com/frecklehead/target-speech-enhancement"
 authors:
   - family-names: Aryal
     given-names: Austina
